@@ -1,0 +1,141 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+/* Clear fix hack */
+.clearfix:after {
+     content: ".";
+     display: block;
+     clear: both;
+     visibility: hidden;
+     line-height: 0;
+     height: 0;
+}
+
+.clear {
+	clear: both;
+}
+
+/******************************************
+/* BASE STYLES
+/*******************************************/
+
+body {
+  background-color: rgb(13, 0, 15);
+}
+
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+main {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
+.center {
+  text-align: center;
+  width: 50%;
+  background-color: white;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2em;
+  padding: 20px;
+}
+
+.fancyInputBox {
+  background-color: grey;
+  width: 70%;
+  border-radius: 4px;
+  margin: 10px;
+  display: block;
+  position: relative;
+  height: 40px;
+  box-sizing: border-box;
+  padding-right: 100px;
+  border-radius: 50px;
+}
+
+.fancyInputBox input {
+  height: 100%;
+  width: 100%;
+  border: none;
+  margin: 0;
+  padding: 15px;
+  border-radius: 50px;
+  background-color: transparent;
+  color: white;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.fancyInputBox button {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  height: 100%;
+  width: 100px;
+  border: none;
+  color: white;
+  background-color: green;
+  border-radius: 50px;
+}
+
+#todos {
+  display: flex;
+  flex-direction: column;
+  width: 70%;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+li span {
+  flex-grow: 1;
+  padding: 5px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: grey;
+}
+
+#removeItem {
+  color: red;
+  border: none;
+}
+
+
+@media screen and (max-width: 1000px) {
+  .center {
+    width: 70%;
+  }
+}
+
+@media screen and (max-width: 512px) {
+  .center {
+    width: 90%;
+  }
+}
+
