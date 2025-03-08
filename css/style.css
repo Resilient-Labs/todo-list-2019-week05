@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    height: 10em;
+    width: 100%;
+    margin: auto;
+    color: white;
+    text-align: center;
+    border-bottom: 5px solid white;
+
+}
+
+h1 {
+    font-size: 3em;
+}
+
+.box {
+    height: 30em;
+    width: 23%;
+    color: white;
+    align-items: center;
+    background: url();
+    border: 1px solid black;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+
+    --border-angle: 0turn;
+    --main-bg: conic-gradient(from var(--border-angle),
+            #213,
+            #112 5%,
+            #112 60%,
+            #213 95%);
+
+    border: solid 5px transparent;
+    border-radius: 2em;
+    --gradient-border: conic-gradient(from var(--border-angle), transparent 25%, #08f, #f03 99%, transparent);
+
+    background:
+
+        var(--main-bg) padding-box,
+
+        var(--gradient-border) border-box,
+        var(--main-bg) border-box;
+
+    background-position: center center;
+
+    animation: bg-spin 5s linear infinite;
+
+    @keyframes bg-spin {
+        to {
+            --border-angle: 1turn;
+        }
+    }
+
+
+}
+
+@property --border-angle {
+    syntax: "<angle>";
+    inherits: true;
+    initial-value: 0turn;
+}
+
+
+.listContainer {
+    height: 90%;
+    width: 100%;
+    margin: auto;
+    flex: 20;
+}
+
+.input-Butns {
+    height: 10%;
+    width: 100%;
+    margin: auto;
+    flex: 1;
+    text-align: center;
+
+}
+
+ul {
+    list-style-type: "\1F44D";
+
+
+}
+
+/* class to enter into the li items */
+.lineThrough {
+    text-decoration: line-through;
+}
