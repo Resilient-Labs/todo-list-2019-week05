@@ -1,0 +1,57 @@
+*{
+  box-sizing: border-box;
+}
+
+
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0f4669;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.toDoList {
+  background: white;
+  text-align: center;
+  width: 350px;
+  padding:20px;
+  height: 300px;
+  margin-top: 40px;
+}
+
+h1 {
+  color: #0f4669;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#deleteButton {
+  margin-top: 10px;
+}
+
+ul {
+  list-style: none;
+  text-align: left;
+  padding-left: 0;
+  
+}
+
+li.strike {
+  text-decoration: line-through;
+  color: gray;
+}
