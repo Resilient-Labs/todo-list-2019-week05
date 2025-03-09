@@ -1,0 +1,34 @@
+/* Style for the task list */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Completed task style */
+.complete {
+    text-decoration: line-through;
+    color: grey;
+}
+
+/*Delete button style*/
+
+.deleteButton {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
