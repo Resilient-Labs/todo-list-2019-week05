@@ -27,6 +27,7 @@ Very simple to do list. Create list items in the input section, mark them comple
 
 Link to project: https://justinjoshistodolist.netlify.app/
 
+![Screenshot](image-2.png)
 
 How It's Made:
 
