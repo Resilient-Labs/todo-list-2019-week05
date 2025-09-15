@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box;
+    background-color: lightgoldenrodyellow;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    padding-top: none;
+    margin-top: none;
+}
+
+.boxes{
+    margin-top: 3%;
+    padding-left: 2%;
+}
+
+.topsection{
+    text-align: center;
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr fr;
+    row-gap: 50%;
+    column-gap: 1%;
+}
+
+main section{
+    border: 1px solid black;
+    width: 90%;
+}
+
+.dosecbut, .delaysecbut, .delegatesecbut, .donotsecbut{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-end;
+    
+}
+
+main section button{
+    display: inline-flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.item{
+    border: 1px solid black;
+}
+
+li{
+    list-style-type: none;
+}
+
+.item{
+    border: 1px solid black;
+}
