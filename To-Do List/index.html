@@ -13,14 +13,14 @@
 	<body>
         <h1>To-Do List Organizer</h1>
         <section class="topsection">
-            <label for="todo"> So, what do you have to do today? </label>
+            <label for="todo" id="todo"> So, what do you have to do today? </label>
             <input type="text" placeholder="Enter your to-do item" id="submittask">
-            <label>Categorize your item</label>
+            <label id="categorize">Categorize your item</label>
         <div class="buttons">
             <button class="dobut">Do</button>
             <button class="delaybut">Delay</button>
             <button class="delegatebut">Delegate</button>
-            <button class="deletebut">Delete</button>
+            <button class="disregardbut">Disregard</button>
         </div>
         </section>
 
@@ -46,8 +46,8 @@
             </div>
 
             <div class="delaysecbut">
-                <button class="clearchecked">Clear Checked</button>
-                <button class="clearall">Clear All</button>
+                <button class="clearchecked" id="clearchecked2">Clear Checked</button>
+                <button class="clearall" id="clearall2">Clear All</button>
             </div>
         </section>
 
@@ -55,31 +55,31 @@
         <section class="delegate">
             <h2> Delegate </h2>
             <div class="checklist">
-                <ul class="delegatecheck">
+                <ul class="delegatecheck" id="delegatecheck">
                 </ul>
             </div>
 
             <div class="delegatesecbut">
-                <button class="clearchecked">Clear Checked</button>
-                <button class="clearall">Clear All</button>
+                <button class="clearchecked" id="clearchecked3">Clear Checked</button>
+                <button class="clearall" id="clearall3">Clear All</button>
             </div>
         </section>
 
 
-        <section class="donot">
+        <section class="disregard">
             <h2> Don't Do </h2>
             <div class="checklist">
-                <ul class="delaycheck">
+                <ul class="disregardcheck" id="disregardcheck" type="checklist">
                 </ul>
             </div>
 
-            <div class="donotsecbut">
-                <button class="clearchecked">Clear Checked</button>
-                <button class="clearall">Clear All</button>
+            <div class="disregardsecbut">
+                <button class="clearchecked" id="clearchecked4">Clear Checked</button>
+                <button class="clearall" id="clearall4">Clear All</button>
             </div>
         </section>
 
-        <button class="cleareverything">Clear List</button>
+        <button class="cleareverything" id="cleareverything">Clear List</button>
     </main>
 
 

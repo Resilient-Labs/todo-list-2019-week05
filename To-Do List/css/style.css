@@ -1,5 +1,8 @@
 *{
     box-sizing: border-box;
+}
+
+body{
     background-color: lightgoldenrodyellow;
 }
 
@@ -10,6 +13,21 @@ h1{
 h2{
     padding-top: none;
     margin-top: none;
+    text-align: center;
+}
+
+#todo{
+    display:block;
+    font-weight: bold;
+    margin-bottom: 2%;
+}
+
+#categorize{
+    font-weight: 200;
+}
+
+input{
+    width: 35%;
 }
 
 .boxes{
@@ -17,8 +35,28 @@ h2{
     padding-left: 2%;
 }
 
+.buttons{
+    margin-top: 2%;
+}
+
 .topsection{
     text-align: center;
+}
+
+.do{
+    background-color: #ff7eb9;
+}
+
+.delegate{
+    background-color: #7afcff;
+}
+
+.delay{
+    background-color: #e7a5d3;
+}
+
+.disregard{
+    background-color: #ffd000;
 }
 
 main{
@@ -34,7 +72,7 @@ main section{
     width: 90%;
 }
 
-.dosecbut, .delaysecbut, .delegatesecbut, .donotsecbut{
+.dosecbut, .delaysecbut, .delegatesecbut, .disregardsecbut{
     width: 100%;
     display: flex;
     justify-content: space-evenly;
@@ -58,4 +96,17 @@ li{
 
 .item{
     border: 1px solid black;
+}
+
+.cleareverything{
+    text-align: center;
+    width: 50%;
+    margin-left: 70%;
+}
+
+@media (max-width: 425){
+    main{
+    row-gap: 25%;
+    column-gap: 0%;
+}
 }
