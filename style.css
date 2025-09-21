@@ -1,0 +1,13 @@
+*{
+    box-sizing: border-box;
+}
+.done{
+    text-decoration: line-through;
+}
+body{
+    text-align: center;
+    background-color: bisque;
+}
+.allTasks{
+    text-decoration: none;
+}
