@@ -40,7 +40,7 @@ function scratch() {
     const items = document.querySelectorAll('ol li')
 
     for (const item of items) {
-        const checkbox = item.querySelector('input[type="checkbox"]')
+        const checkbox = item.querySelector('input[type="checkbox"]') //got this from stack overflow
         const span = item.querySelector('span')
 
         if (checkbox && span) {
