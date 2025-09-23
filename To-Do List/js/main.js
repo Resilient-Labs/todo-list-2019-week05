@@ -64,6 +64,7 @@ btnclearEverything.addEventListener ('click', clearall);
 const inputBox = document.getElementById("submittask")
 console.log(inputBox);
 
+
 //CONSTS//
 
 
@@ -77,7 +78,7 @@ function run1 () {
         let li = document.createElement("li");
        let newCheckBoxID = 'checkbox_' + li.innerHTML;
         let newCheckBox = document.createElement("INPUT");
-        newCheckBox.setAttribute("type", "checkbox");
+        newCheckBox.setAttribute("type", "checkbox"); //My dev friend Susan helped me on lines 81-83 here. I had figured out that appendChild was the right method to use but with some help from mentor Gus had not yet figured out how  to get it working. This is also code that you'll see repeated throughout.// 
         newCheckBox.setAttribute("id", newCheckBoxID);
         newCheckBox.setAttribute("class", 'item');
         li.innerHTML = inputBox.value;
@@ -86,18 +87,18 @@ function run1 () {
         console.log(document.querySelector("#docheck"));
     }
 }
-
+// For this section coming ahead - function clearcheck1 () {}, I received help from my dev friend Susan after spending a couple hours looking different ways of clearing only the checked items in a list. You will see this function repeated throughout for the different boxes. //
 function clearcheck1 () {
     const childCheckboxes = document.querySelectorAll("#docheck li");
     console.log(childCheckboxes);
     for(let i = 0; i<=childCheckboxes.length; i++){
-       console.log(childCheckboxes.innerHTML);
+       console.log(childCheckboxes.innerHTML); 
         if (childCheckboxes[i].querySelector('input[type="checkbox"]').checked) childCheckboxes[i].remove();
     }
     
     document.querySelector('#docheck').replaceChildren(childCheckboxes);
 }
-
+//For this function - function clearall1 () {} - and all of its subsequent uses, I used what I had learned from my dev friend Susan above with tweaks to get this button to delete all items upon click.// 
 function clearall1 () {
     const childCheckboxes = document.querySelectorAll("#docheck li");
     console.log(childCheckboxes);
@@ -279,7 +280,7 @@ function clearall (){
     const listItems = document.querySelectorAll('li');
 
     listItems.forEach(listItem => {
-      listItem.parentNode.removeChild(listItem);
+      listItem.parentNode.removeChild(listItem); //For this line of code I received help from mentor Michael Kazin //
     });
 }
 
