@@ -46,8 +46,7 @@ Users can add tasks, check them off, clear all tasks, or remove the last task wi
 
 ---
 
-## 📸 Screenshot (optional)
-<!-- You can add a screenshot here later -->
+## 📸 Screenshot 
 ![App Screenshot](images/demo.png)
 
 ---
