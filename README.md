@@ -1,4 +1,3 @@
-[comment]: # (this was written with the help of chat GPT)
 # 📝 To-Do List App
 
 A simple to-do list web application built with **HTML**, **CSS**, and **vanilla JavaScript**.  
