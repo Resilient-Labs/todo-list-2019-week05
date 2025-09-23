@@ -17,11 +17,11 @@ Users can add tasks, check them off, clear all tasks, or remove the last task wi
 ---
 
 ## 📂 Project Structure
-├── index.html # Main HTML file (layout & structure)
-├── css/
-│ └── style.css # Styling and responsiveness
-└── js/
-└── main.js # App logic and interactivity
+- ├── index.html # Main HTML file (layout & structure)
+- ├── css/
+- │ └── style.css # Styling and responsiveness
+- └── js/
+- └── main.js # App logic and interactivity
 ---
 
 ## 🎨 Styling
