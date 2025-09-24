@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css" />
+  <title>To-do List</title>
+</head>
+<body>
+
+  <section>
+    <h1>To Do</h1>
+
+    <h2> My Tasks</h2>
+    <input id="input" type="text" placeholder="Add list">
+
+    <!-- got some assistance with the buttons structures from Innocent-->
+    <button onclick="addTask()">Add New Task</button>
+
+    <button onclick="clearAll()" class="pressdown">Clear All</button>
+
+  
+    <button onclick="toggleCompletedView()" id="completedBtn">Completed</button> <!-- reference from https://www.youtube.com/watch?v=G0jO8kUrg-I -->
+
+    <button onclick="clearDisplay()" class="clearCompleted">Clear Completed</button>
+
+    <ul id="lsts">
+     
+    </ul>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
