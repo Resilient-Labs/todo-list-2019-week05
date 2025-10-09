@@ -1,22 +1,17 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+This project is a simple web-based to-do list with a dynamic user interface. It lets users add tasks, mark them as completed, delete them all at once, and filter the view to show only completed tasks.
 
-### Goal: Build a Simple Todo List
+<img width="1044" height="479" alt="image" src="https://github.com/user-attachments/assets/3d48dffd-9631-475b-983a-8ca744c9ac4e" />
 
-### How to submit your code for review:
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Tools used: HTML, CSS, JavaScript
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+Lessons learned: 
+- How to manipulate the DOM to add and remove elements,
+- How to handle user events like clicks,
+- How to filter the view to show only completed tasks
+
+ Notes:
+- I've completed the challenge: 4
+- How do I feel about my code: 4
+- I would need feedback on my clear completed button because I could not make it functional
+
