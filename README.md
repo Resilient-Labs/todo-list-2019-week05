@@ -3,6 +3,9 @@
 
 This project is a simple web-based to-do list with a dynamic user interface. It lets users add tasks, mark them as completed, delete them all at once, and filter the view to show only completed tasks.
 
+<img width="1044" height="479" alt="image" src="https://github.com/user-attachments/assets/3d48dffd-9631-475b-983a-8ca744c9ac4e" />
+
+
 Tools used: HTML, CSS, JavaScript
 
 Lessons learned: 
