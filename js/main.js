@@ -71,10 +71,7 @@ clearAll.addEventListener('click', ()=>{
     while (gridContainer.children.length > 3){
         gridContainer.removeChild(gridContainer.lastChild);
     }
-
     rowCount = 1;
-
-
 })
 
 //-----Clear Completed Button Functionality-----------
