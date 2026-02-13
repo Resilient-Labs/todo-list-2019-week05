@@ -1,22 +1,31 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+# Todo List Synopsis
 
-### Goal: Build a Simple Todo List
+_Goal: Build a Simple Todo List_
 
-### How to submit your code for review:
+<hr />
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+<img src="./Screenshot 2025-11-10 at 7.26.49 PM.png">
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+<hr />
+
+## In this project, I learned about:
+
+#### Git and GitHub
+- Forking a repo
+- Cloning a repo
+- Creating a new branch
+- Navigating the Git
+- Pushing code back to Git
+- Making a pull request
+
+#### HTML & CSS
+- Making and styling a table
+- Reviewed making a fullscreen video as a background
+- Styling backgrounds with gradients
+
+#### JavaScript
+- Using a checkbox to collect data on the current state of the DOM
+- Insert and delete table rows effectively in the DOM via a function.
+- Use JavaScript's Date object to verify the due date against the actual date
+
+<hr />
