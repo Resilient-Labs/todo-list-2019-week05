@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+    	<meta charset="utf-8">
+    	<meta name="description" content="This is where your description goes">
+    	<meta name="keywords" content="one, two, three">
+
+		<title>To Do List</title>
+
+		<!-- external CSS link -->
+		<link rel="stylesheet" href="css/normalize.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header>
+			<span class="ToDoList">To Do List</span>
+		</header>
+		<main id="myGrid">
+				<div class="numberCol">
+					<span class="numColOut">1</span>
+				</div>
+				<div class="leftColumn">
+					<input id="chckB" class="checkBox" type="checkbox"/>
+				</div>
+				<div class="contentColumn">
+					<input id="input" class="inputBox" type="text" size="50" placeholder="Add ToDo Content"/>
+				</div>	
+		</main>
+		<footer>
+			<div class="buttonsDiv">
+				<div class="clearCompletedDiv">
+					<input id="clearCompButt" class="clearCompletedButt" type="button" value="Clear Completed"/>
+				</div>
+				<div class="clearAllDiv">
+					<input id="clearAllButt" class="clearAllButt" type="button" value="Clear All"/>
+				</div>
+				<div class="addItemDiv">
+					<input id="addItButt" class="addItemButt" type="button" value="Add Item"/>
+				</div>
+			</div>
+		</footer>
+
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+	<!-- id="numCol"
+	id="lftCol"
+	id="contCol" -->
+</html>
