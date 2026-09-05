@@ -1,0 +1,41 @@
+
+
+*{box-sizing: border-box;}
+
+body{display: flex;
+     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+     background-image: url('/kelly-sikkema-N3o-leQyFsI-unsplash.jpg');
+     background-size: cover;
+ margin-left: 100px;
+    }
+
+#appBox{ text-align: center;
+  
+  height: 600px;
+         width: 900px;
+         margin-top: 40px;
+         margin-right: 50px;
+         padding-top: 30px;
+}
+
+span{  margin-bottom: 20px;
+  font-weight: 900;
+    color: #A30000;
+       font-size: 22px;
+    }
+
+form{padding-top: 5px;}
+input{height: 35px; width: 150px;}
+.taskList{padding-top: 2px;}
+h3{color: white;
+  font-size: 70px;}
+
+#submit{
+  width: 30px;
+  height: 30px;
+  color: red;
+}
+
+ .tasks{color: white;}
