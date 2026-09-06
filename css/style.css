@@ -1,0 +1,86 @@
+*{
+    box-sizing: border-box;  
+}
+
+body{
+    background-image: 
+        url("../img/paper.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+h1{
+    font-family: 'Rubik Doodle Shadow', system-ui, sans-serif;
+    font-size: 3rem;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+}
+
+li {
+    list-style: none;
+}
+#itemList{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.3rem;
+    padding: 0;
+}
+
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.delete-btn {
+  padding: 4px 10px;
+  font-size: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #d71730;
+  color: white;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+#deleteAllButton{
+color: rgb(113, 108, 108);
+font-size: 0.8rem;
+border: none;
+background-color: transparent;
+  
+}
+
+.deleteAllContainer{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-evenly;
+
+}
+
+h1, .form-container{
+    display: flex;
+    justify-content: center;
+}
+
+#lists{
+    border: 0.3rem solid darkgrey;
+    box-shadow: 5px;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+
+}
+
+#list-button{
+    border: 0.2rem solid rgb(58, 56, 56);
+    box-shadow: 0.3rem;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+
+}
