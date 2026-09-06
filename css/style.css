@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Page */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: rgb(229 222 222);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 85px;
+}
+
+
+/* MAIN */
+.todo-list{
+    width: 100%;
+    max-width: 550px;
+    padding: 20px;
+}
+
+
+/* HEADING */
+h1 {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    margin-left: 25px;
+}
+
+
+/* Task Input */
+#taskInput {
+    width: 75%;
+    border: none;
+    border-bottom: 1px solid rgb(204, 204, 204);
+    background: transparent;
+    padding: 12px 4px;
+    margin-left: 20px;
+    margin-top: 30px;
+    font-size: 20px;
+    color: rgb(172 171 171);
+}
+
+
+/* Input when clicked to highlight that user is inside of input*/
+#taskInput:focus {
+    border-bottom-color: rgb(51 51 51);
+    outline: none;
+}
+
+
+
+/* Removes bullet points from list items*/
+#taskList {
+    list-style: none;
+    margin-top: 25px;
+}
+
+
+/* Individual task */
+#taskList li {
+    display: flex;
+    align-items: center;
+    padding: 14px 4px;
+    border-bottom: 1px solid rgb(229, 229, 229);
+    font-size: 17px;
+}
+
+
+/* Checkbox */
+#taskList input[type="checkbox"] {
+    margin-right: 12px;
+    width: 17px;
+    height: 17px;
+    
+}
+
+
+/* Delete button */
+#taskList button {
+    border: none;
+    background: transparent;
+    color: rgb(153 153 153);
+    font-size: 13px;
+    padding: 5px;
+}
+
+
+/* Delete ALL completed button */
+#deleteCompleteButton {
+    margin-top: 25px;
+    border: none;
+    background: transparent;
+    color: rgb(153, 153, 153);
+    font-size: 13px;
+    padding: 5px 0;
+}
