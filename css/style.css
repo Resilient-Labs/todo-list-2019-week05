@@ -17,3 +17,11 @@ li {
   cursor: pointer;
   margin-left: 10px;
 }
+
+#deleteAllButton{
+  color: rgb(169, 164, 164);
+  font-size: 0.8rem;
+  border: none;
+  background-color: transparent;
+  
+}

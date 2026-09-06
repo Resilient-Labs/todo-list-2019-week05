@@ -1,44 +1,41 @@
 document.querySelector('#listForm').addEventListener('submit', addToList);
+document.querySelector("#deleteAllButton").addEventListener('click', deleteAll);
 const listInput = document.querySelector("#lists");
 const itemList = document.querySelector("#itemList")
 
-function addToList(event) {
-    event.preventDefault();
+function createListItem(text) {
+  const li = document.createElement("li");
 
-    const item = listInput.value 
+  const checkbox = document.createElement("input");
+  checkbox.type = "checkbox";
 
-    if (item === "") {
-        return;
-    }
+  const taskText = document.createElement("span");
+  taskText.textContent = ` ☕ ${text}`;
 
+  const deleteBtn = document.createElement("button");
+  deleteBtn.textContent = "x";
+  deleteBtn.type = "button";
+  deleteBtn.classList.add("delete-btn");
 
-    const newListItem = document.createElement("li");
+  li.appendChild(checkbox);
+  li.appendChild(taskText);
+  li.appendChild(deleteBtn);
 
-    const checkbox = document.createElement("input");
-    checkbox.type = "checkbox";
-
-    
-    const taskText = document.createElement("span");
-    taskText.textContent = ` ☕ ${item}`;
-
-    const deleteBtn = document.createElement("button");
-    deleteBtn.textContent = "Delete";
-    deleteBtn.type = "button";
-    deleteBtn.classList.add("delete-btn");
-
-    
-    newListItem.appendChild(checkbox);
-    newListItem.appendChild(taskText);
-    newListItem.appendChild(deleteBtn);
-
-   
-    itemList.appendChild(newListItem);
-
-    
-    listInput.value = "";
-
+  return li;
 }
-itemList.addEventListener("click", function(event) {
+
+function addToList(event) {
+  event.preventDefault();
+
+  const item = listInput.value.trim();
+  if (item === "") return;
+
+  itemList.appendChild(createListItem(item));
+  listInput.value = "";
+  listInput.focus();
+}
+
+itemList.addEventListener("click", function (event) {
   const target = event.target;
 
   if (target.type === "checkbox") {
@@ -46,11 +43,11 @@ itemList.addEventListener("click", function(event) {
     taskText.classList.toggle("completed", target.checked);
   }
 
-
-  itemList.addEventListener("click", function(event) {
-    const target = event.target;
-
-    if (target.classList.contains("delete-btn")) {
+  if (target.classList.contains("delete-btn")) {
     target.closest("li").remove();
-  } 
-});})
+  }
+});
+
+function deleteAll() {
+    itemList.innerHTML = "";
+  }
