@@ -61,7 +61,7 @@ if(input!=""){
 
   // add checkbox for each list created
    list.append(checkBox)
-      button.textContent = "Delete"
+      button.textxsContent = "Delete"
         button.classList.add("delete-btn")
 
         // delete a task from the DOM

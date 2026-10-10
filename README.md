@@ -1,27 +1,17 @@
+# ✅ Todo List App
 
+A simple to-do list web app built with HTML, CSS, and JavaScript.
 
-## Overview
+## Demo
 
-This app lets a user:
-- Add a new task
-- View all tasks in a list
-- Mark tasks as complete
-- Remove tasks that are no longer needed
-The goal of the project is to practice building a clean, functional front-end interface for managing everyday tasks.
+![Todo list demo](image/todolist.png)
 
 ## Features
-- Simple task input
-- To-do list display
-- Completion tracking
-- Task deletion
 
-## Example flow
-Type a task in the input field
+- Add a new task from the input field
+- Mark tasks as complete with a checkbox
+- Delete individual tasks
+- Clear all tasks with the clear button
+- Minimal, responsive styling for a clean task manager interface
 
-Press the add button
 
-The task appears in the to-do list
-
-Click the task or a completion control to mark it done
-
-Remove it when it is no longer needed
