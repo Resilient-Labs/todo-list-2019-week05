@@ -1,22 +1,34 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+# 📝 To Do List
 
-### Goal: Build a Simple Todo List
+A lightweight to-do list that lets you add tasks, mark them as done, and clear them out.
 
-### How to submit your code for review:
+## Demo
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Live: [https://todo-list-rc-alpha.vercel.app/](https://todo-list-rc-alpha.vercel.app/)
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Screenshots
+
+![Adding Task](img/Adding%20Task.jpeg)
+![Completed](img/completed.jpeg)
+
+## Features
+
+- Add new tasks with the input box and the + button
+- Click a task to mark it as done (it gets a strikethrough)
+- Clear all completed tasks with one button
+
+## Built With
+
+- HTML5
+- CSS3
+- JavaScript
+- Deployed on [Vercel](https://vercel.com/)
+
+## Getting Started
+
+1. Clone the repo
+   ```bash
+   git clone https://github.com/sabrinalindev/todo-list.git
+   cd todo-list
+   ```
+2. Open `index.html` in your browser
