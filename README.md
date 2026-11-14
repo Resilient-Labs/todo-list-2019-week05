@@ -4,6 +4,8 @@ A simple to-do list: add tasks, check them off, and clear the whole list.
 
 Everything runs in the browser — tasks are not saved anywhere, so reloading the page starts a fresh list.
 
+Live Link: https://tbrown320.github.io/todo-list-week05/
+
 ![Screenshot of list](Screenshot.png)
 
 ## What it does
