@@ -7,6 +7,8 @@ The application provides a straightforward way to manage tasks and keep track of
 
 <img width="1758" height="909" alt="Screenshot 2026-11-09 at 12 30 33 AM" src="https://github.com/user-attachments/assets/ae121fee-8165-4982-a764-6033e06b64d1" />
 
+## Deployed Site
+https://todolistrc.onrender.com
 
 ## Features
 Add Tasks: Create and add new tasks to the todo list.\
