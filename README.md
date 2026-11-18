@@ -1,22 +1,43 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+# 📝 Todo List
+A simple, interactive To-do List application where userss can organize daily tasks, track completed items, and remove tasks when they're no longer needed.
 
-### Goal: Build a Simple Todo List
+<img width="1142" height="561" alt="Screenshot 2026-11-17 at 11 49 17 PM" src="https://github.com/user-attachments/assets/6e0477c5-0ea8-4ac6-9463-85fec99b6921" />
 
-### How to submit your code for review:
+## Features
+- Add Tasks: Create new tasks using the input field
+- Complete Tasks: Mark tasks as completed using checkboxes
+- Visual Feedback: Completed tasks are displayed with a strikethrough
+- Delete Individual Tasks: Remove tasks individually with a confirmation prompt
+- Delete Completed Tasks: Remove all checked tasks at once
+- Input Validation: Prevents users from adding empty tasks
+- Simple Interface: Clean, minimal design for easy task management
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+## Tech Stack
+- HTML
+- CSS3 
+- JavaScript
 
-Example:
+## Getting Started
+Follow these steps to run the project locally: 
+1. Clone the repository
 ```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
+git clone https://github.com/CarlyJovon/todo-list.git
 ```
+2. Navigate to the project directory
+```
+cd todo-list
+```
+3. Open the application
+Open `index.html` in your preferred web browser.
+
+No additional dependencies, installations, or build tools are required.
+
+## How to Use
+- Open the To-do List application in your browser
+- Enter a task in the input field
+- Click **Add Task** to add it to your list
+- Select the checkbox next to a task to mark it complete
+- Click **Delete** next to an individual task to remove it
+- Use **Delete All** to remove all completed tasks
+
+Note: Tasks are currently stored in the page's DOM and are not saved between browser sessions. Refreshing the page will clear the list.
