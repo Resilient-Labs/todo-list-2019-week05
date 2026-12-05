@@ -1,22 +1,32 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+## To-Do List
+A simple and intuitive task management application that allows you to add, check off, and cross out items on your daily list.
+## Live Demo
+https://camerondcrawley.github.io/To-Do-List2/
+## Features
+Add New Tasks: Easily add any task or reminder to your list.
 
-### Goal: Build a Simple Todo List
+Check Off Completed Tasks: Mark items as finished when you complete them so you can keep track of your progress.
 
-### How to submit your code for review:
+Delete Checked Items: Remove all completed tasks at once to keep your list clean and focused on what remains.
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Clear the Whole List: Start fresh whenever you want by clearing all tasks with a single action.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## How It Works
+Adding a Task: Type your task into the input box and click Add (or press Enter).
+
+Completing a Task: Click or tap on a task to check it off.
+
+Removing Done Tasks: Click the Delete Checked button to clear away any items you've already completed.
+
+Clearing All: Click the Clear All button to remove every item from your list and start completely clean.
+
+## Built With
+HTML
+
+CSS
+
+JavaScript
+
+<img width="2368" height="1294" alt="image" src="https://github.com/user-attachments/assets/909acf8d-7330-4d23-9edf-d920b5c4d731" />
+
+
