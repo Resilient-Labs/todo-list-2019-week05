@@ -1,22 +1,18 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+# ✅ Todo List App
 
-### Goal: Build a Simple Todo List
+A simple to-do list web app built with HTML, CSS, and JavaScript.
 
-### How to submit your code for review:
+## Demo
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+![Todo list demo](image/todolist.png)
+https://dagmawitesfay.github.io/todo-list-2019-week05/
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Features
+
+- Add a new task from the input field
+- Mark tasks as complete with a checkbox
+- Delete individual tasks
+- Clear all tasks with the clear button
+- Minimal, responsive styling for a clean task manager interface
+
+
