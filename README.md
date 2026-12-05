@@ -1,22 +1,35 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+# To Do List
 
-### Goal: Build a Simple Todo List
+A simple to-do list: add tasks, check them off, and clear the whole list.
 
-### How to submit your code for review:
+Everything runs in the browser — tasks are not saved anywhere, so reloading the page starts a fresh list.
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+Live Link: https://tbrown320.github.io/todo-list-week05/
 
-Example:
+![Screenshot of list](Screenshot.png)
+
+## What it does
+
+- Add a task from the input box.
+- Check a task's box to mark it done (it gets a strikethrough); uncheck to undo.
+- Delete List clears every task at once.
+
+## Tech stack
+
+- HTML, CSS, JavaScript (no build step, no server, no storage)
+
+## How to run it
+
+Open `index.html` in a browser and start adding tasks.
+
+## Project structure
+
 ```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
+index.html    - task input, Add Task / Delete List buttons, and the task list
+style.css     - page styling
+js/main.js    - adding tasks, checking them off, clearing the list
 ```
+
+---
+
+Thay Brown — thaybrown22@gmail.com · https://thaythecoder.netlify.app · https://github.com/tbrown320 · https://www.linkedin.com/in/thaybrown
