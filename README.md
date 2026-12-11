@@ -1,22 +1,34 @@
-# ✅ Week05 Bootcamp2019 Project: Todo List
+<img width="953" height="502" alt="image" src="https://github.com/user-attachments/assets/ca2b52a6-d5cf-4750-b7cc-4e090482bead" />
 
-### Goal: Build a Simple Todo List
+Live Link: https://rahtodolist.netlify.app/
 
-### How to submit your code for review:
+# To-Do List App
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+A simple and interactive To-Do List application designed to help users organize their daily tasks, track their progress, and improve productivity.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Overview
+
+This application provides a straightforward interface where users can add tasks, mark them as completed, and clear their task list. The goal is to make everyday task management simple and accessible.
+
+## Features
+
+- Add new tasks using the input field.
+- Mark tasks as completed using checkboxes.
+- Clear tasks using the Clear button.
+- Simple and user-friendly interface.
+- Customized background and styling.
+- Dynamic task management.
+
+## Technologies Used
+
+- **HTML5** – Application structure.
+- **CSS3** – Layout, background, and styling.
+- **JavaScript** – DOM manipulation, event handling, and application functionality.
+
+## How It Works
+
+1. Enter a task in the input field.
+2. Click the **Add** button to add the task to the list.
+3. Select the checkbox next to a task to mark it as completed.
+4. Use the **Clear** button to clear tasks.
+

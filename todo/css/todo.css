@@ -1,0 +1,19 @@
+/* Universal */
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0
+}
+section{
+    background-color: blanchedalmond;
+    width: 60%;
+    margin:10% auto;
+        h1{
+            text-align: center;
+        }
+        ul{
+            list-style: none;
+           
+        }
+    }
